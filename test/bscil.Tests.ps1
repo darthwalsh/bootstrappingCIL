@@ -46,7 +46,7 @@ BeforeAll {
     $script:compileI++ # MAYBE use a stable name, then check file write time to reuse binary
     $name = BinDir "$($shortname)_$($script:compileI).exe"
     $compiler = Get-Compiler $target
-    $line = "$compiler < $target > $name" # MAYBE sc -raw (powershell destroys binary data in stream)
+    $line = "$compiler < $target > $name"
 
     if ((Get-Description) -in @("ilasm", "bscilN.bscilN", "bscilN.unit")) {
       $line = "$compiler $target -OUTPUT=$name"

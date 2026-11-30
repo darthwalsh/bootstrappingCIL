@@ -22,6 +22,8 @@ And verifying each language can self-host:
 Running Tests
 -------------
 
+See [test/README.md](test/README.md) for the test strategy and planned work.
+
 ```powershell
 Install-Module Pester
 
